@@ -14,7 +14,7 @@
     "php": "^8.2",
     "composer/installers": "^1.3",
     "concrete5/community_badges_client": "dev-master",
-    "concrete5/core": "9.2.0",
+    "concrete5/core": "^9.5",
     "concrete5/dependency-patches": "^1.6.1",
     "concretecms/community_translation": "^1",
     "concretecms/concrete_cms_theme": "dev-master",
@@ -35,7 +35,12 @@
       "kylekatarnls/update-helper": true
     },
     "preferred-install": "dist",
-    "sort-packages": true
+    "sort-packages": true,
+    "audit": {
+      "ignore": {
+        "PKSA-w9tt-7782-78jx": "Mitigated: concrete5/dependency-patches applies a fix for CVE-2026-102601 to league/flysystem 1.x. No fixed 1.x release exists and concrete5/core 9.5.x requires flysystem ^1.1.10."
+      }
+    }
   },
   "extra": {
     "allow-subpatches": [
@@ -51,7 +56,7 @@
   "repositories": {
     "portlandlabs": {
       "type": "composer",
-      "url": "https://composer.portlandlabs.com"
+      "url": "https://gitlab.com/api/v4/group/53241887/-/packages/composer/packages.json"
     }
   }
 }
